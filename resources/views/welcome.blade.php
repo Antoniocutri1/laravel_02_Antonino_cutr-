@@ -31,10 +31,14 @@
         </div>
     </nav>
 
-    <header>
-        <h1 class="text-center text-danger">
-            HOME PAGE
-        </h1>
+    <header class="container">
+        <div class="row vh-100">
+            <div class="col-12 align-items-center justify-content-center d-flex">
+                <h1 class=" text-danger display-1 fw-bold">
+                    HOME PAGE
+                </h1>
+            </div>
+        </div>
     </header>
     
     <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>
