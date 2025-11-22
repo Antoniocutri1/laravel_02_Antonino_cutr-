@@ -1,15 +1,15 @@
 <?php
 
+use App\Http\Controllers\ServiceController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', function () {
     return view('welcome');
 })->name('home');
 
-Route::get('/pagina1', function () {
+Route::get('/chi-siamo', function () {
     return view('chi_siamo');
 })->name('chi-siamo');
 
-Route::get('/pagina2', function () {
-    return view('servizi.servizi');
-})->name('servizi');
+Route::get('/service', [ServiceController::class, 'service'])->name('servizi');
+Route::get('/service/{id}',[ServiceController::class, 'detail'])->name('detail');
